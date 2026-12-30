@@ -1,0 +1,6 @@
+Hand tracking: MediaPipe 0.10.35 by Google (Apache 2.0). The model file app\hand.task
+holds the palm detection and hand landmark models from MediaPipe 0.10.21.
+
+Modified here: libmediapipe.dll loads hmnonet.dll instead of WININET.dll. hmnonet.dll is
+a small stand-in that refuses every connection, which switches off MediaPipe's usage
+reporting so the app stays offline.

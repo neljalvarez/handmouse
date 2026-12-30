@@ -10,9 +10,12 @@ START
 3. Click Start and raise both hands, palms open, facing the camera.
 4. Check LEFT and RIGHT on the picture. If they don't match your hands,
    turn on "Swap left and right".
+5. The first time, a short setup learns your hands. Follow the steps on the right,
+   or click Skip setup. "Redo setup" runs it again.
 
 GESTURES (right hand moves, left hand clicks)
 Move           Right hand open, move it
+Precision      Right thumb on the index fingertip, other fingers open: 1/4 speed
 Left click     Left palm: push toward the camera, then pull back
 Double click   Push twice within a second
 Right click    Left hand: fold your 4 fingers, thumb sticking OUT
@@ -27,6 +30,12 @@ Side button 2  Right fist, fold your left fingers with the thumb out (Forward)
 Open your left hand again after each gesture before doing the next one.
 A right fist also holds the cursor still. Left-handed? Set Cursor hand to Left
 and everything above swaps sides.
+
+COMFORT
+Cursor style    Direct: the cursor is where your hand points.
+                Accelerated: like a real mouse. Slow hand = precise, fast hand = far.
+                To reposition your hand, close it to a fist, move it, open it again.
+Elbows on desk  Moves the tracking area lower and makes it smaller.
 
 CAMERA
 Mirror camera         On: the picture looks like a mirror. Off: it looks the way
@@ -55,5 +64,11 @@ Doesn't work in one program        That program runs as administrator. Run
                                    HandMouse.exe as administrator too.
 Cursor icon stuck as a hand        Open and close Hand Mouse once.
 
-The camera picture is processed on this PC only. Nothing is recorded or uploaded.
+FINDING PROBLEMS
+HandMouse.exe --record saves the hand positions (never the picture) to
+%APPDATA%\HandMouse\recordings. See what was detected, from this folder:
+runtime\python.exe tools\replay.py
+
+The camera picture is processed on this PC only. Nothing is uploaded, and nothing
+is recorded unless you start it with --record.
 Settings are kept in %APPDATA%\HandMouse. To uninstall, delete this folder and that one.
